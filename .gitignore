@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build artifacts (release exe below is intentionally tracked)
+build/
+*.spec
+dist/*
+!dist/LoLChromaHelper.exe
+
+# Local runtime data and reports
+runs/
+cache/
+tests/_tmp*/
+.buyer.lock
+*.log
+*.jsonl
+
+# Personal history and local exploration scripts
+FINAL_REPORT.md
+FINAL_REPORT.json
+FINAL_REPORT.md
+scan.py
+check_gui_data.py
+explore*.py
+
+# OS/editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
